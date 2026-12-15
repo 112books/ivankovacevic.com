@@ -1,33 +1,6 @@
 {
-  "generated": "2026-12-14T18:18:59Z",
+  "generated": "2026-12-15T22:29:37Z",
   "events": [
-    {
-      "@type": "MusicEvent",
-      "name": "BGKO Special INSTRUMENTAL Concert, BGKO Special INSTRUMENTAL Concert",
-      "startDate": "2026-12-13T17:00:00+00:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "BGKO"
-      },
-      "endDate": "2026-12-13T19:00:00+00:00",
-      "location": {
-        "@type": "Place",
-        "name": "BGKO Special INSTRUMENTAL Concert",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Chiasso",
-          "addressLocality": "Switzerland",
-          "addressCountry": "ES"
-        }
-      },
-      "description": "Gracias a más de 14 años de apasionada trayectoria, la Barcelona Gipsy balKan Orchestra (BGKO) se ha consolidado como un referente indiscutible en la escena mundial de la música balcánica. Su manera d",
-      "url": "https://www.bandsintown.com/t/109050925?app_id=js_ivankovacevic.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=ticket",
-      "eventStatus": "https://schema.org/EventScheduled",
-      "organizer": {
-        "@type": "MusicGroup",
-        "name": "BGKO"
-      }
-    },
     {
       "@type": "MusicEvent",
       "name": "Bratia Rendez•Vous feat. Adrian Cunningham",
