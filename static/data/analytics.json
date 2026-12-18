@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T14:40:40Z",
-  "generated": "2026-12-18T14:40:40Z",
+  "generated_at": "2026-12-18T23:20:16Z",
+  "generated": "2026-12-18T23:20:16Z",
   "period": {
     "start": "2025-11-13",
     "end": "2026-12-18"
@@ -1108157,7 +1108157,7 @@
     {
       "id": "Chrome",
       "name": "Chrome",
-      "count": 557
+      "count": 558
     },
     {
       "id": "Firefox",
@@ -1108179,7 +1108179,7 @@
     {
       "id": "Android",
       "name": "Android",
-      "count": 146
+      "count": 147
     },
     {
       "id": "macOS",
@@ -1108201,7 +1108201,7 @@
     {
       "id": "phone",
       "name": "phone",
-      "count": 216
+      "count": 217
     },
     {
       "id": "tablet",
@@ -1108253,7 +1108253,7 @@
     {
       "id": "HR",
       "name": "Croatia",
-      "count": 36
+      "count": 37
     },
     {
       "id": "CH",
