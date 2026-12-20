@@ -1,31 +1,6 @@
 {
-  "generated": "2026-12-19T08:49:57Z",
+  "generated": "2026-12-20T08:56:12Z",
   "events": [
-    {
-      "@type": "MusicEvent",
-      "name": "Bratia Rendez•Vous feat. Adrian Cunningham",
-      "startDate": "2026-12-18T18:00:00+00:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Bratia"
-      },
-      "endDate": "2026-12-18T20:30:00+00:00",
-      "location": {
-        "@type": "Place",
-        "name": "Jamboree Jazz & Dance Club",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Pl. Reial",
-          "addressLocality": "España",
-          "addressCountry": "ES"
-        }
-      },
-      "eventStatus": "https://schema.org/EventScheduled",
-      "organizer": {
-        "@type": "MusicGroup",
-        "name": "Bratia"
-      }
-    },
     {
       "@type": "MusicEvent",
       "name": "Bratia Rendez•Vous feat Adrian Cunningham, Can Met, La Bisbal",
@@ -81,12 +56,12 @@
     {
       "@type": "MusicEvent",
       "name": "Jamboree Jazz",
-      "startDate": "2026-12-27T19:00:00+00:00",
+      "startDate": "2026-12-27T21:00:00+00:00",
       "performer": {
         "@type": "MusicGroup",
         "name": "Barcelona Big Blues Band"
       },
-      "endDate": "2026-12-27T21:00:00+00:00",
+      "endDate": "2026-12-27T23:00:00+00:00",
       "location": {
         "@type": "Place",
         "name": "Jamboree Jazz",
