@@ -1,32 +1,6 @@
 {
-  "generated": "2026-12-20T08:56:12Z",
+  "generated": "2026-12-21T09:58:21Z",
   "events": [
-    {
-      "@type": "MusicEvent",
-      "name": "Bratia Rendez•Vous feat Adrian Cunningham, Can Met, La Bisbal",
-      "startDate": "2026-12-19T19:00:00+00:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Bratia"
-      },
-      "endDate": "2026-12-19T21:00:00+00:00",
-      "location": {
-        "@type": "Place",
-        "name": "Associació CAN MET",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Av. de les Voltes",
-          "addressLocality": "España",
-          "addressCountry": "ES"
-        }
-      },
-      "description": "Join with Google Meet: https://meet.google.com/cbh-epbt-qvp\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
-      "eventStatus": "https://schema.org/EventScheduled",
-      "organizer": {
-        "@type": "MusicGroup",
-        "name": "Bratia"
-      }
-    },
     {
       "@type": "MusicEvent",
       "name": "Bratia Extravaganza + JOC, Teatre de Cerdanyola",
