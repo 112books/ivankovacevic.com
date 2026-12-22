@@ -1,32 +1,6 @@
 {
-  "generated": "2026-12-21T09:58:21Z",
+  "generated": "2026-12-22T09:45:11Z",
   "events": [
-    {
-      "@type": "MusicEvent",
-      "name": "Bratia Extravaganza + JOC, Teatre de Cerdanyola",
-      "startDate": "2026-12-20T18:00:00+00:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Bratia"
-      },
-      "endDate": "2026-12-20T20:00:00+00:00",
-      "location": {
-        "@type": "Place",
-        "name": "Ateneu Cerdanyola",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Carrer de la Indústria",
-          "addressLocality": "España",
-          "addressCountry": "ES"
-        }
-      },
-      "description": "Bratia Extravaganza feat. La Jove Orquestra de Cerdanyola (JOC)\n\nJoin with Google Meet: https://meet.google.com/egp-tzqf-erb\n\nLearn more about Meet at: https://support.google.com/a/users/answer/928272",
-      "eventStatus": "https://schema.org/EventScheduled",
-      "organizer": {
-        "@type": "MusicGroup",
-        "name": "Bratia"
-      }
-    },
     {
       "@type": "MusicEvent",
       "name": "Jamboree Jazz",
